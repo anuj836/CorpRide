@@ -89,13 +89,13 @@ class ErrorBoundary extends Component {
 
 // --- Firebase Initialization ---
 const firebaseConfig = {
-  apiKey: "AIzaSyDNTgDQn4MRa1U1faig5j9pRQem5vjjQ1I",
-  authDomain: "corpride-8f7b6.firebaseapp.com",
-  projectId: "corpride-8f7b6",
-  storageBucket: "corpride-8f7b6.firebasestorage.app",
-  messagingSenderId: "909021598458",
-  appId: "1:909021598458:web:8f62d63425ec34f52aaf43",
-  measurementId: "G-CPZVWVQV12"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 // Initialize Firebase safely
